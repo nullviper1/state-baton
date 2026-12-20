@@ -1,0 +1,58 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. A binding is missing, misdirected or outside its expected phase"
+          },
+          "properties": {
+            "decision": "block",
+            "reference": "7d3a286eea3e2a02570413a454423f4d58c5619850371d9a7912c3902f75aff9",
+            "risk": 55
+          },
+          "ruleId": "R3"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "state-baton",
+          "rules": [
+            {
+              "id": "R1",
+              "shortDescription": {
+                "text": "Remove and import plans disagree with the reviewed mapping"
+              }
+            },
+            {
+              "id": "R2",
+              "shortDescription": {
+                "text": "Another binding exists or an address is occupied"
+              }
+            },
+            {
+              "id": "R3",
+              "shortDescription": {
+                "text": "A binding is missing, misdirected or outside its expected phase"
+              }
+            },
+            {
+              "id": "R4",
+              "shortDescription": {
+                "text": "The maintenance window or unbound time budget is exhausted"
+              }
+            },
+            {
+              "id": "R5",
+              "shortDescription": {
+                "text": "Evidence is partial, stale, inconsistent or no longer frozen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

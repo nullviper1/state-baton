@@ -1,0 +1,1956 @@
+[
+  {
+    "expect": [],
+    "name": "expected source",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [],
+    "name": "expected gap",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 7
+        },
+        "sequence": 2
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "gap"
+  },
+  {
+    "expect": [],
+    "name": "expected destination",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R1"
+    ],
+    "name": "different import ID",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R1"
+    ],
+    "name": "unplanned removal",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.extra": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.extra": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.extra": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R2"
+    ],
+    "name": "occupied target",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {
+          "aws_s3_bucket.audit": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {
+            "aws_s3_bucket.audit": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          }
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R2"
+    ],
+    "name": "other state already owns object",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {
+          "aws_s3_bucket.mirror": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {
+            "aws_s3_bucket.mirror": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R5"
+    ],
+    "name": "missing independent evidence",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": false,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": false,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R4"
+    ],
+    "name": "expired window",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800000000,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999100,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "R5"
+    ],
+    "name": "unapproved freeze",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "7777777777777777777777777777777777777777777777777777777777777777",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 7
+        },
+        "sequence": 2
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "gap"
+  },
+  {
+    "expect": [
+      "R3",
+      "R5"
+    ],
+    "name": "missing witness",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "shared": 20,
+          "storage": 7
+        },
+        "sequence": 2
+      },
+      "schema_version": "1",
+      "states": {
+        "shared": {},
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "gap"
+  },
+  {
+    "expect": [
+      "R3"
+    ],
+    "name": "lost import",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R3"
+    ],
+    "name": "swapped bindings",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.audit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.cold": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R2",
+      "R3"
+    ],
+    "name": "source still manages one resource",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R4"
+    ],
+    "name": "ownership gap exceeded",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 30,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R5"
+    ],
+    "name": "witness changed",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 6,
+          "shared": 20,
+          "storage": 8
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R5"
+    ],
+    "name": "target revision did not advance",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 7
+        },
+        "sequence": 3
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "destination"
+  },
+  {
+    "expect": [
+      "R5"
+    ],
+    "name": "stale sequence",
+    "now": 1800000030,
+    "observation": {
+      "capture": {
+        "captured": 1800000030,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 20,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {},
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "gap"
+  },
+  {
+    "expect": [
+      "invalid"
+    ],
+    "name": "duplicate destination",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "3333333333333333333333333333333333333333333333333333333333333333",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  },
+  {
+    "expect": [
+      "invalid"
+    ],
+    "name": "malformed handle",
+    "now": 1800000000,
+    "observation": {
+      "capture": {
+        "captured": 1800000000,
+        "complete": true,
+        "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "revisions": {
+          "archive": 5,
+          "shared": 19,
+          "storage": 7
+        },
+        "sequence": 1
+      },
+      "schema_version": "1",
+      "states": {
+        "archive": {},
+        "shared": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "storage": {}
+      }
+    },
+    "packet": {
+      "adopt": {
+        "changes": {
+          "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "file": "4444444444444444444444444444444444444444444444444444444444444444",
+        "generated": 1800000000
+      },
+      "before": {
+        "capture": {
+          "captured": 1800000000,
+          "complete": true,
+          "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "revisions": {
+            "archive": 5,
+            "shared": 19,
+            "storage": 7
+          },
+          "sequence": 1
+        },
+        "schema_version": "1",
+        "states": {
+          "archive": {},
+          "shared": {
+            "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "storage": {}
+        }
+      },
+      "manifest": {
+        "audience": "staff",
+        "backups": {
+          "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "batch": "split-042",
+        "closes": 1800001800,
+        "max_gap": 600,
+        "moves": [
+          {
+            "end": "aws_s3_bucket.cold",
+            "start": "aws_s3_bucket.archive"
+          },
+          {
+            "end": "aws_s3_bucket.audit",
+            "start": "aws_s3_bucket.logs"
+          }
+        ],
+        "opens": 1799999970,
+        "schema_version": "1",
+        "source": "shared",
+        "target": "storage",
+        "witnesses": [
+          "archive"
+        ]
+      },
+      "remove": {
+        "changes": {
+          "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "file": "not-a-digest",
+        "generated": 1800000000
+      },
+      "schema_version": "1"
+    },
+    "phase": "source"
+  }
+]

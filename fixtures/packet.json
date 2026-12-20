@@ -1,0 +1,68 @@
+{
+  "adopt": {
+    "changes": {
+      "aws_s3_bucket.audit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "file": "4444444444444444444444444444444444444444444444444444444444444444",
+    "generated": 1800000000
+  },
+  "before": {
+    "capture": {
+      "captured": 1800000000,
+      "complete": true,
+      "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "revisions": {
+        "archive": 5,
+        "shared": 19,
+        "storage": 7
+      },
+      "sequence": 1
+    },
+    "schema_version": "1",
+    "states": {
+      "archive": {},
+      "shared": {
+        "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "storage": {}
+    }
+  },
+  "manifest": {
+    "audience": "staff",
+    "backups": {
+      "shared": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "storage": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "batch": "split-042",
+    "closes": 1800001800,
+    "max_gap": 600,
+    "moves": [
+      {
+        "end": "aws_s3_bucket.cold",
+        "start": "aws_s3_bucket.archive"
+      },
+      {
+        "end": "aws_s3_bucket.audit",
+        "start": "aws_s3_bucket.logs"
+      }
+    ],
+    "opens": 1799999970,
+    "schema_version": "1",
+    "source": "shared",
+    "target": "storage",
+    "witnesses": [
+      "archive"
+    ]
+  },
+  "remove": {
+    "changes": {
+      "aws_s3_bucket.archive": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aws_s3_bucket.logs": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "file": "3333333333333333333333333333333333333333333333333333333333333333",
+    "generated": 1800000000
+  },
+  "schema_version": "1"
+}

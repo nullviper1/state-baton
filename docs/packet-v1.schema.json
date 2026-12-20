@@ -1,0 +1,276 @@
+{
+  "$defs": {
+    "Capture": {
+      "additionalProperties": false,
+      "properties": {
+        "captured": {
+          "exclusiveMinimum": 0,
+          "maximum": 253402300799,
+          "title": "Captured",
+          "type": "integer"
+        },
+        "complete": {
+          "title": "Complete",
+          "type": "boolean"
+        },
+        "freeze": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Freeze",
+          "type": "string"
+        },
+        "revisions": {
+          "maxProperties": 18,
+          "patternProperties": {
+            "^[a-z0-9][a-z0-9_.-]{0,95}$": {
+              "maximum": 2147483647,
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          "title": "Revisions",
+          "type": "object"
+        },
+        "sequence": {
+          "maximum": 2147483647,
+          "minimum": 1,
+          "title": "Sequence",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "sequence",
+        "captured",
+        "complete",
+        "freeze",
+        "revisions"
+      ],
+      "title": "Capture",
+      "type": "object"
+    },
+    "Manifest": {
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$",
+          "title": "Audience",
+          "type": "string"
+        },
+        "backups": {
+          "maxProperties": 2,
+          "patternProperties": {
+            "^[a-z0-9][a-z0-9_.-]{0,95}$": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            }
+          },
+          "title": "Backups",
+          "type": "object"
+        },
+        "batch": {
+          "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$",
+          "title": "Batch",
+          "type": "string"
+        },
+        "closes": {
+          "exclusiveMinimum": 0,
+          "maximum": 253402300799,
+          "title": "Closes",
+          "type": "integer"
+        },
+        "max_gap": {
+          "maximum": 3600,
+          "minimum": 30,
+          "title": "Max Gap",
+          "type": "integer"
+        },
+        "moves": {
+          "items": {
+            "$ref": "#/$defs/Move"
+          },
+          "maxItems": 2000,
+          "minItems": 1,
+          "title": "Moves",
+          "type": "array"
+        },
+        "opens": {
+          "exclusiveMinimum": 0,
+          "maximum": 253402300799,
+          "title": "Opens",
+          "type": "integer"
+        },
+        "schema_version": {
+          "const": "1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$",
+          "title": "Source",
+          "type": "string"
+        },
+        "target": {
+          "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$",
+          "title": "Target",
+          "type": "string"
+        },
+        "witnesses": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_.-]{0,95}$",
+            "type": "string"
+          },
+          "maxItems": 16,
+          "title": "Witnesses",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "audience",
+        "batch",
+        "source",
+        "target",
+        "witnesses",
+        "opens",
+        "closes",
+        "max_gap",
+        "moves",
+        "backups"
+      ],
+      "title": "Manifest",
+      "type": "object"
+    },
+    "Move": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "maxLength": 512,
+          "minLength": 3,
+          "pattern": "^[A-Za-z_][A-Za-z0-9_\\.:\\[\\]\\x22/-]+$",
+          "title": "End",
+          "type": "string"
+        },
+        "start": {
+          "maxLength": 512,
+          "minLength": 3,
+          "pattern": "^[A-Za-z_][A-Za-z0-9_\\.:\\[\\]\\x22/-]+$",
+          "title": "Start",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "Move",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "capture": {
+          "$ref": "#/$defs/Capture"
+        },
+        "schema_version": {
+          "const": "1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "states": {
+          "maxProperties": 18,
+          "patternProperties": {
+            "^[a-z0-9][a-z0-9_.-]{0,95}$": {
+              "patternProperties": {
+                "^[A-Za-z_][A-Za-z0-9_\\.:\\[\\]\\x22/-]+$": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "propertyNames": {
+                "maxLength": 512,
+                "minLength": 3
+              },
+              "type": "object"
+            }
+          },
+          "title": "States",
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema_version",
+        "capture",
+        "states"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "Plan": {
+      "additionalProperties": false,
+      "properties": {
+        "changes": {
+          "maxProperties": 2000,
+          "minProperties": 1,
+          "patternProperties": {
+            "^[A-Za-z_][A-Za-z0-9_\\.:\\[\\]\\x22/-]+$": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            }
+          },
+          "propertyNames": {
+            "maxLength": 512,
+            "minLength": 3
+          },
+          "title": "Changes",
+          "type": "object"
+        },
+        "file": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "File",
+          "type": "string"
+        },
+        "generated": {
+          "exclusiveMinimum": 0,
+          "maximum": 253402300799,
+          "title": "Generated",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "file",
+        "generated",
+        "changes"
+      ],
+      "title": "Plan",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "adopt": {
+      "$ref": "#/$defs/Plan"
+    },
+    "before": {
+      "$ref": "#/$defs/Observation"
+    },
+    "manifest": {
+      "$ref": "#/$defs/Manifest"
+    },
+    "remove": {
+      "$ref": "#/$defs/Plan"
+    },
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "manifest",
+    "before",
+    "remove",
+    "adopt"
+  ],
+  "title": "Packet",
+  "type": "object"
+}

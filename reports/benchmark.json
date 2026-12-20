@@ -1,0 +1,299 @@
+{
+  "all": {
+    "counts": {
+      "f1": 0.874977,
+      "fn": 680,
+      "fp": 682,
+      "fpr": 0.250183,
+      "precision": 0.874816,
+      "recall": 0.875138,
+      "tn": 2044,
+      "tp": 4766
+    },
+    "exact": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2726,
+      "tp": 5446
+    },
+    "id_only": {
+      "f1": 0.933412,
+      "fn": 680,
+      "fp": 0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 0.875138,
+      "tn": 2726,
+      "tp": 4766
+    },
+    "median_ms": 5.845,
+    "observations": 8172,
+    "p95_ms": 14.726,
+    "timed_batches": 360
+  },
+  "families": {
+    "Azure": {
+      "bindings": 181,
+      "checkpoints": {
+        "committed": {
+          "decision": "allow",
+          "totals": {
+            "destination": 181
+          },
+          "unsafe": 0
+        },
+        "detached": {
+          "decision": "block",
+          "totals": {
+            "gap": 181
+          },
+          "unsafe": 181
+        },
+        "dual_owner": {
+          "decision": "block",
+          "totals": {
+            "collision": 181
+          },
+          "unsafe": 181
+        },
+        "interrupted": {
+          "decision": "block",
+          "totals": {
+            "destination": 91,
+            "gap": 90
+          },
+          "unsafe": 90
+        },
+        "misdirected": {
+          "decision": "block",
+          "totals": {
+            "destination": 91,
+            "wrong_target": 90
+          },
+          "unsafe": 90
+        },
+        "not_started": {
+          "decision": "block",
+          "totals": {
+            "source": 181
+          },
+          "unsafe": 181
+        }
+      },
+      "counts": {
+        "f1": 0.874914,
+        "fn": 90,
+        "fp": 91,
+        "fpr": 0.250689,
+        "precision": 0.874309,
+        "recall": 0.875519,
+        "tn": 272,
+        "tp": 633
+      },
+      "exact": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 363,
+        "tp": 723
+      },
+      "id_only": {
+        "f1": 0.933628,
+        "fn": 90,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 0.875519,
+        "tn": 363,
+        "tp": 633
+      },
+      "local_lab_seconds": 6.29,
+      "median_ms": 1.875,
+      "observations": 1086,
+      "p95_ms": 3.297,
+      "timed_batches": 120
+    },
+    "terraform-aws-modules": {
+      "bindings": 489,
+      "checkpoints": {
+        "committed": {
+          "decision": "allow",
+          "totals": {
+            "destination": 489
+          },
+          "unsafe": 0
+        },
+        "detached": {
+          "decision": "block",
+          "totals": {
+            "gap": 489
+          },
+          "unsafe": 489
+        },
+        "dual_owner": {
+          "decision": "block",
+          "totals": {
+            "collision": 489
+          },
+          "unsafe": 489
+        },
+        "interrupted": {
+          "decision": "block",
+          "totals": {
+            "destination": 245,
+            "gap": 244
+          },
+          "unsafe": 244
+        },
+        "misdirected": {
+          "decision": "block",
+          "totals": {
+            "destination": 245,
+            "wrong_target": 244
+          },
+          "unsafe": 244
+        },
+        "not_started": {
+          "decision": "block",
+          "totals": {
+            "source": 489
+          },
+          "unsafe": 489
+        }
+      },
+      "counts": {
+        "f1": 0.874968,
+        "fn": 244,
+        "fp": 245,
+        "fpr": 0.250255,
+        "precision": 0.874744,
+        "recall": 0.875192,
+        "tn": 734,
+        "tp": 1711
+      },
+      "exact": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 979,
+        "tp": 1955
+      },
+      "id_only": {
+        "f1": 0.933442,
+        "fn": 244,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 0.875192,
+        "tn": 979,
+        "tp": 1711
+      },
+      "local_lab_seconds": 23.45,
+      "median_ms": 6.308,
+      "observations": 2934,
+      "p95_ms": 12.446,
+      "timed_batches": 120
+    },
+    "terraform-google-modules": {
+      "bindings": 692,
+      "checkpoints": {
+        "committed": {
+          "decision": "allow",
+          "totals": {
+            "destination": 692
+          },
+          "unsafe": 0
+        },
+        "detached": {
+          "decision": "block",
+          "totals": {
+            "gap": 692
+          },
+          "unsafe": 692
+        },
+        "dual_owner": {
+          "decision": "block",
+          "totals": {
+            "collision": 692
+          },
+          "unsafe": 692
+        },
+        "interrupted": {
+          "decision": "block",
+          "totals": {
+            "destination": 346,
+            "gap": 346
+          },
+          "unsafe": 346
+        },
+        "misdirected": {
+          "decision": "block",
+          "totals": {
+            "destination": 346,
+            "wrong_target": 346
+          },
+          "unsafe": 346
+        },
+        "not_started": {
+          "decision": "block",
+          "totals": {
+            "source": 692
+          },
+          "unsafe": 692
+        }
+      },
+      "counts": {
+        "f1": 0.875,
+        "fn": 346,
+        "fp": 346,
+        "fpr": 0.25,
+        "precision": 0.875,
+        "recall": 0.875,
+        "tn": 1038,
+        "tp": 2422
+      },
+      "exact": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 1384,
+        "tp": 2768
+      },
+      "id_only": {
+        "f1": 0.933333,
+        "fn": 346,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "tn": 1384,
+        "tp": 2422
+      },
+      "local_lab_seconds": 43.52,
+      "median_ms": 9.754,
+      "observations": 4152,
+      "p95_ms": 18.838,
+      "timed_batches": 120
+    }
+  },
+  "os": "Windows",
+  "python": "3.12.16",
+  "repetitions": 20,
+  "schema_version": "1",
+  "source_sha256": "84a56a779e51e2a8f65a44023498a400d7c0d5dab58c4d2c6c884bec3e5bb994",
+  "terraform": "1.14.7",
+  "unique_bindings": 1362
+}

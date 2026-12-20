@@ -1,0 +1,48 @@
+{
+  "bindings": [
+    {
+      "end": "aws_s3_bucket.cold",
+      "next": "Verify the destination and keep the source retired",
+      "owner_count": 1,
+      "owners": [
+        [
+          "storage",
+          "aws_s3_bucket.cold"
+        ]
+      ],
+      "rules": [],
+      "start": "aws_s3_bucket.archive",
+      "status": "destination"
+    },
+    {
+      "end": "aws_s3_bucket.audit",
+      "next": "Hold other writers. Reconcile the missing binding against the approved import",
+      "owner_count": 0,
+      "owners": [],
+      "rules": [
+        "R3"
+      ],
+      "start": "aws_s3_bucket.logs",
+      "status": "gap"
+    }
+  ],
+  "deadline": 1800000600,
+  "decision": "block",
+  "evaluated": 1800000030,
+  "historical": true,
+  "observation": "5088ef5d0f4f0467e91e6f675d6a7db647389099518c96830f53f30cce226383",
+  "phase": "destination",
+  "reference": "7d3a286eea3e2a02570413a454423f4d58c5619850371d9a7912c3902f75aff9",
+  "risk": 55,
+  "rules": [
+    "R3"
+  ],
+  "schema_version": "1",
+  "totals": {
+    "destination": 1,
+    "gap": 1
+  },
+  "weights": {
+    "R3": 55
+  }
+}

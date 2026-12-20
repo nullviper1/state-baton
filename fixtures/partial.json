@@ -1,0 +1,21 @@
+{
+  "capture": {
+    "captured": 1800000030,
+    "complete": true,
+    "freeze": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "revisions": {
+      "archive": 5,
+      "shared": 20,
+      "storage": 8
+    },
+    "sequence": 3
+  },
+  "schema_version": "1",
+  "states": {
+    "archive": {},
+    "shared": {},
+    "storage": {
+      "aws_s3_bucket.cold": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  }
+}
