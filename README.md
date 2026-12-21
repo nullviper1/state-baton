@@ -1,5 +1,7 @@
 # State Baton
 
+[![CI](https://github.com/nullviper1/state-baton/actions/workflows/ci.yml/badge.svg)](https://github.com/nullviper1/state-baton/actions/workflows/ci.yml)
+
 **Which objects still need an owner after a Terraform state split?**
 
 A platform team is moving two buckets from a shared workspace to a storage workspace. The source has forgotten both. The destination imported one before the job stopped. Before anyone retries the migration, the on-call engineer needs the missing address, the observed owners and the exact plans that were approved.
@@ -7,6 +9,10 @@ A platform team is moving two buckets from a shared workspace to a storage works
 State Baton checks both plans against a transfer manifest, reserves the affected workspaces inside the service, and compares independent state snapshots before, during and after the handoff. It runs on a private runner. The service has no cloud credentials and never applies Terraform.
 
 [Native trial](#run-the-native-trial) · [Sample report](reports/example.json) · [Benchmark](docs/benchmark.md) · [Operations](docs/operations.md) · [Upgrades and recovery](docs/maintenance.md)
+
+![State Baton blocking a retry because one bucket has no owner](docs/demo.png)
+
+*Drawn from the real output of `state-baton demo`.*
 
 ## Try the interrupted handoff
 
